@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-arch-refresh
 title: Arch Doc Refresh — PROJ-ARCH.md back to code conformance
 description: >-
@@ -17,12 +17,12 @@ changelog:
   - version: 0.1.0
     date: 2026-09-16
     changes:
-      - "initial draft — promoted from the update-arch-doc maintenance command (NoizuPromptLingo commands/update-arch-doc.md): structure contract became gates, recon steps became the run"
+      - "initial draft — promoted from the update-arch-doc maintenance command (the update-arch-doc command): structure contract became gates, recon steps became the run"
       - "plans[] references nrp-layout-refresh as a declared forward reference (sibling PROJ-LAYOUT refresh plan, not yet authored)"
 
 x-sources: >-
-  Authored from the update-arch-doc command family in
-  Portfolio/Apps/AI/NoizuPromptLingo/commands/: update-arch-doc.md is the canonical
+  Authored from the update-arch-doc command family (repo commands dir):
+  update-arch-doc.md is the canonical
   source this plan promotes — its structure contract (main doc under 300 lines,
   sections 15 lines or less with 2-4 sentence summary plus arch/ pointer, arch
   files under 200 lines, Mermaid-over-ASCII diagrams, summary-file sync,
@@ -30,8 +30,8 @@ x-sources: >-
   (layer, service, pattern, technology-stack validation) became M1. update-arch-v2.md
   (the /update-arch command) contributed the drift-report table format, the
   update-mode matrix (refresh/expand/targeted — this plan keeps refresh and
-  drift-check-only), and the preserve-manual-edits rule. npl-update-arch-doc.md is
-  the NPL-fenced variant of the same guide — same contract, alternate syntax.
+  drift-check-only), and the preserve-manual-edits rule. update-arch-doc has an
+  alternate fenced variant of the same guide — same contract, alternate syntax.
   The monorepo's own docs/PROJ-ARCH.md + docs/PROJ-ARCH.summary.md + docs/arch/
   family is the living example of the target shape; the Mermaid+PlantUML dual
   pairing is the fleet ERD convention from the PROJ-SCHEMA doc family.

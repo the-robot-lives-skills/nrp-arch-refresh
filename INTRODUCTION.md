@@ -52,7 +52,7 @@ releases — a landed docs PR in a submodule repo hands to
 
 - Manifest schema: **run-planner** (`references/plan-manifest-spec.md`)
 - Upstream source: **update-arch-doc** command
-  (`Portfolio/Apps/AI/NoizuPromptLingo/commands/update-arch-doc.md` — the
-  structure contract this plan promotes into gates)
+  (the
+  update-arch-doc command — the structure contract this plan promotes into gates)
 - Sibling: **nrp-layout-refresh** (PROJ-LAYOUT refresh — declared forward
   reference) · Handoff: **nrp-release-promote**

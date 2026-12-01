@@ -7,7 +7,7 @@ description: Executable run plan refreshing a repo's architecture docs to code c
 
 Brings a repo's `docs/PROJ-ARCH.md` family back to conformance with the current
 code — executing the **update-arch-doc** structure contract as a gated,
-evidence-backed run. The manifest (`plan.yaml`, `noizu.run-plan/v1`) is normative —
+evidence-backed run. The manifest (`plan.yaml`, `nrp.run-plan/v1`) is normative —
 this file orients; the runner executes from the manifest.
 
 ## The refresh shape (30 seconds)
@@ -59,7 +59,7 @@ this file orients; the runner executes from the manifest.
 
 > For the manifest schema, see **run-planner** (`references/plan-manifest-spec.md`).
 > This plan promotes the **update-arch-doc** command
-> (`Portfolio/Apps/AI/NoizuPromptLingo/commands/update-arch-doc.md`) — its structure
+> (the update-arch-doc command) — its structure
 > contract is the source of every M2-M4 gate; `update-arch-v2.md` contributed the
 > drift-report format and preserve-manual-edits rule; the monorepo's own
 > `docs/PROJ-ARCH.md` + `docs/arch/` family is the living example of the target shape.
